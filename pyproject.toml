@@ -1,0 +1,10 @@
+[project]
+name="whatsinmypack"
+version="1.0.0"
+description="AI-Powered app to analyze packaged food item using Google Gemini"
+
+[tool.flet]
+org = "com.ashmitpal"
+
+[tool.flet.app]
+path="."
