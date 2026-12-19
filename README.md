@@ -23,3 +23,4 @@ Some information may be outdated, incomplete, or inaccurate. Users are advised t
 ## Credits
 * Microsoft Copilot - Helped me learn Flet from scratch and assisted in debugging individual modules throughout development.
 * My Father - Introduced me to AI integration in Python and inspired me to explore practical AI-powered applications.
+* Kharanshu Mehta - Designed the App Icon.
