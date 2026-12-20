@@ -14,6 +14,10 @@ What'sInMyPack is an AI-Powered app for analyzing packaged food products using G
 2) The selected photo is passed onto Google Gemini
 3) Google Gemini returns the nutritional information, ingredients, potentially harmful ingredients, one line summary and Nutri-score Rating in JSON format
 4) The extracted information is displayed in the form of a scrollable table.
+
+## Limitations
+1) There is a delay of few seconds between clicking the Select Image of Food Item button and the display of the results
+2) During this delay, the button is not rendered inactive.
    
 ## Disclaimer
 What'sInMyPack uses AI-generated content  based on publicly available information.
